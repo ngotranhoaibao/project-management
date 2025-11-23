@@ -1,0 +1,32 @@
+# POST http://localhost:3001/project
+# Content-Type: application/json
+
+# {
+#   "name": "Project2",
+#   "description": "This is project 1",
+#   "owner": "69205af60e28d9e4e16595db",
+#   "members": [
+#     "69205e054a413b2c781d9b76",
+#     "69205e054a413b2c781d9b76"
+#   ]
+  
+# }
+
+# GET http://localhost:3001/project
+
+# GET http://localhost:3001/project/69206579abc5357740ecd3d6
+
+# PUT http://localhost:3001/project/69206579abc5357740ecd3d6
+#  Content-Type: application/json
+
+# {
+#   "name": "Project2",
+#   "description": "This is project 1",
+#   "owner": "69205fb25a907319e72d31fd",
+#   "members": [
+#     "69205e054a413b2c781d9b76",
+#     "69205fb25a907319e72d31fd"
+#   ]
+# }
+
+DELETE http://localhost:3001/project/69206579abc5357740ecd3d6
