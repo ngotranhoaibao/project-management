@@ -11,7 +11,7 @@ const options = {
     },
     servers: [
       { url: "http://localhost:3001" },
-      { url: "https://project-management-nodejs.onrender.com" },
+      { url: "https://project-management-umkk.onrender.com" },
     ],
     components: {
       schemas: {

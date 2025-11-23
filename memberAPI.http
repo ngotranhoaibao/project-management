@@ -1,12 +1,12 @@
-POST http://localhost:3001/member
-Content-Type: application/json
+# POST http://localhost:3001/member
+# Content-Type: application/json
 
-{
-  "name": "aaaa",
-  "email": "abc@gmail.com"
-}
+# {
+#   "name": "aaaa",
+#   "email": "abc@gmail.com"
+# }
 
-# GET http://localhost:3001/member    
+GET http://localhost:3001/member    
 
 # GET http://localhost:3001/member/69205e054a413b2c781d9b76
 
